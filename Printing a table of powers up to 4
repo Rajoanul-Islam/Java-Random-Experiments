@@ -1,0 +1,10 @@
+class P_one{
+    public static void main(String[] args){
+        //Printing table head
+        System.out.println("a \t a^2 \t a^3 \t a^4");
+        for(int i=1; i<=4; i++){
+            //Printing table content
+            System.out.println(i + " \t " + i*i + " \t " + i*i*i + " \t " + i*i*i*i + " \t ");
+       }
+    }
+}
